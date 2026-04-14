@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+.main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap: 40px; /* space between cards */
+    justify-items: center; /* center cards */
+    margin-top: 150px;
+}
+
+.card{
+    width: 500px;
+    height: auto;
+     position: relative;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+.text{
+    width: 100%;   /* instead of 500px */
+    padding: 20px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: black;
+    color: white;
+}
+.color{
+    margin-left: 20px;
+    color: red;
+}
+.color1{
+       margin-left: 20px;
+    color: white;
+}
+/* Default (Desktop) */
+/* .main{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+} */
+
+/* Tablet */
+@media (max-width: 900px){
+    .main{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 500px){
+    .main{
+        grid-template-columns: 1fr;
+    }
+}
